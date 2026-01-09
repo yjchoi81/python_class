@@ -1,0 +1,19 @@
+@startuml Happy
+
+!pragma teoz true
+box "In Your Mind" #LightBlue
+participant Bob
+box "Real world "
+participant Alice
+participant John
+end box
+
+end box
+participant Others
+
+Bob -> Alice : I wanna go home
+Alice -> John : I know but we are still studying
+John -> Other: are you leaving? :(
+
+@enduml
+
